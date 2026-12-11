@@ -22,6 +22,12 @@
       <a class="nav-link is-current" href="index.html" aria-current="page">Home</a>
       <a class="nav-link" href="about.html">About</a>
       <a class="nav-link" href="projects.html">Projects</a>
+      <div class="theme-picker" role="group" aria-label="Choose site theme">
+        <button class="theme-swatch" type="button" data-theme-choice="cream" aria-label="Cream theme" title="Cream theme" aria-pressed="true"></button>
+        <button class="theme-swatch" type="button" data-theme-choice="gray" aria-label="Light gray theme" title="Light gray theme" aria-pressed="false"></button>
+        <button class="theme-swatch" type="button" data-theme-choice="blue" aria-label="Soft blue theme" title="Soft blue theme" aria-pressed="false"></button>
+        <button class="theme-swatch" type="button" data-theme-choice="dark" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button>
+      </div>
       <a class="github-link" href="https://github.com/murdzz11/murdzz11.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio on GitHub (opens in a new tab)">
         <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/github.svg" alt="" width="17" height="17">
         <span>GitHub</span>
@@ -42,6 +48,45 @@
         </div>
       </div>
       <img class="hero-photo" src="images/profile.jpg" alt="Portrait of Mesud outdoors">
+    </section>
+
+    <section class="home-section page-shell reveal" aria-labelledby="skills-title">
+      <div class="home-section-heading">
+        <p class="section-kicker">TOOLS &amp; INTERESTS</p>
+        <h2 id="skills-title">What I work with</h2>
+      </div>
+      <ul class="skill-tags" aria-label="Technologies and interests">
+        <li>Python</li>
+        <li>MakeCode</li>
+        <li>LEGO EV3</li>
+        <li>Telegram bots</li>
+        <li>Discord bots</li>
+      </ul>
+    </section>
+
+    <section class="home-section page-shell reveal" aria-labelledby="project-preview-title">
+      <div class="home-section-heading">
+        <p class="section-kicker">SELECTED WORK</p>
+        <h2 id="project-preview-title">A few things I've made</h2>
+      </div>
+      <div class="home-project-grid">
+        <a class="home-project-card" href="projects.html#project-one">
+          <img src="images/project1-1.jpg" alt="Breadboard circuit with jumper wires and a lit LED">
+          <span class="project-meta"><span>PROJECT 01</span><span>ELECTRONICS</span></span>
+          <span class="home-project-title">Breadboard circuits</span>
+        </a>
+        <a class="home-project-card" href="projects.html#project-two">
+          <img src="images/project2-1.jpg" alt="Mesud teaching students during an Hour of Code visit to a lyceum">
+          <span class="project-meta"><span>PROJECT 02</span><span>CODING</span></span>
+          <span class="home-project-title">Hour of Code</span>
+        </a>
+        <a class="home-project-card" href="projects.html#project-three">
+          <img src="images/project3-1.jpg" alt="LEGO Mindstorms EV3 robot positioned over a black line">
+          <span class="project-meta"><span>PROJECT 03</span><span>ROBOTICS</span></span>
+          <span class="home-project-title">Line-following robot with LEGO EV3</span>
+        </a>
+      </div>
+      <a class="text-link home-all-projects" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
